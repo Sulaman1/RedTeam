@@ -1,0 +1,25 @@
+{
+  "events": [
+    {
+      "id": "A",
+      "scheme": "http",
+      "trusted_proxy": true,
+      "tls_terminates_at_proxy": false,
+      "certificate_validation": "enabled"
+    },
+    {
+      "id": "B",
+      "scheme": "https",
+      "trusted_proxy": true,
+      "tls_terminates_at_proxy": true,
+      "certificate_validation": "enabled"
+    },
+    {
+      "id": "C",
+      "scheme": "https",
+      "trusted_proxy": false,
+      "tls_terminates_at_proxy": false,
+      "certificate_validation": "disabled"
+    }
+  ]
+}

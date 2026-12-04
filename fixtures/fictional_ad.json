@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "group_membership": {
+    "alice": [
+      "Employees"
+    ],
+    "bob": [
+      "Domain Admins"
+    ],
+    "svc_build": [
+      "Service Accounts"
+    ]
+  },
+  "delegations": [
+    {
+      "principal": "svc_build",
+      "permission": "GenericAll",
+      "scope": "all users"
+    }
+  ]
+}

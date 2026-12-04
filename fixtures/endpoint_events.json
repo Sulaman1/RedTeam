@@ -1,0 +1,20 @@
+{
+  "events": [
+    {
+      "process": "fictional-agent.exe",
+      "event": "unsigned_binary"
+    },
+    {
+      "process": "fictional-agent.exe",
+      "event": "autorun_modified"
+    },
+    {
+      "process": "fictional-agent.exe",
+      "event": "outbound_connect"
+    },
+    {
+      "process": "signed-backup.exe",
+      "event": "outbound_connect"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+ID,Attack or security condition,Environment,Companion script
+R01,Outbound callback from an unexpected process,Owned-system / offline evidence,02_reverse_receiver.py + 03_reverse_sender.py
+R02,Unmonitored egress from server subnet,Owned-system / offline evidence,19_incident_timeline.py
+R03,Reverse SSH forwarding policy drift,Owned-system / offline evidence,01_scope_guard.py
+R04,Remote administration agent impersonation,Owned-system / offline evidence,16_static_artifact_review.py
+R05,Internet-exposed debug listener,Owned-system / offline evidence,01_scope_guard.py
+R06,Callback destination encoded in configuration,Owned-system / offline evidence,16_static_artifact_review.py
+R07,Connection retry burst during outage,Owned-system / offline evidence,19_incident_timeline.py
+R08,Unaudited direct RDP or SSH,Owned-system / offline evidence,01_scope_guard.py
+W01,Open wireless network carrying sensitive application traffic,Owned-system / offline evidence,04_wifi_config_audit.py
+W02,Legacy WEP configuration,Owned-system / offline evidence,04_wifi_config_audit.py
+W03,WPA/TKIP compatibility mode,Owned-system / offline evidence,04_wifi_config_audit.py
+W04,Weak WPA2-Personal shared passphrase,Owned-system / offline evidence,04_wifi_config_audit.py
+W05,WPA2 AES/CCMP correctly configured,Owned-system / offline evidence,04_wifi_config_audit.py
+W06,WPA3 SAE downgrade exposure in transition mode,Owned-system / offline evidence,04_wifi_config_audit.py
+W07,Protected Management Frames not enforced,Owned-system / offline evidence,05_deauth_capture_analysis.py
+W08,WPS PIN enrollment enabled,Owned-system / offline evidence,04_wifi_config_audit.py
+W09,WPA2-Enterprise EAP certificate validation missing,Owned-system / offline evidence,04_wifi_config_audit.py
+W10,WPA3-Enterprise policy mismatch,Owned-system / offline evidence,04_wifi_config_audit.py
+W11,Guest network shares private LAN,Owned-system / offline evidence,01_scope_guard.py
+W12,Rogue SSID resembles approved wireless network,Owned-system / offline evidence,05_deauth_capture_analysis.py
+N01,Deauthentication burst against a client,Controlled simulation or approved review,20_parse_80211_pcap.py
+N02,Spoofed disassociation identity,Controlled simulation or approved review,20_parse_80211_pcap.py
+N03,Rogue DHCP server on a local network,Controlled simulation or approved review,14_proxy_evidence.py
+N04,ARP cache conflict,Controlled simulation or approved review,14_proxy_evidence.py
+N05,DNS answer inconsistency,Controlled simulation or approved review,14_proxy_evidence.py
+N06,Plaintext HTTP intercepted by explicit proxy,Controlled simulation or approved review,14_proxy_evidence.py
+N07,Certificate validation disabled,Controlled simulation or approved review,15_tls_policy_audit.py
+N08,TLS interception certificate trust expansion,Controlled simulation or approved review,14_proxy_evidence.py
+N09,Evil-twin-style captive portal impersonation,Controlled simulation or approved review,08_email_header_review.py
+N10,Unusual Bluetooth or RF interference coincides with Wi-Fi failures,Controlled simulation or approved review,05_deauth_capture_analysis.py
+M01,Trojan masquerades as an update,Controlled simulation or approved review,09_file_static_triage.py
+M02,Unsigned binary runs from temporary directory,Controlled simulation or approved review,07_endpoint_event_review.py
+M03,Process name imitates system component,Controlled simulation or approved review,16_static_artifact_review.py
+M04,Suspicious service auto-start,Controlled simulation or approved review,07_endpoint_event_review.py
+M05,Scheduled task unexpectedly launched,Controlled simulation or approved review,07_endpoint_event_review.py
+M06,Script interpreter downloads code,Controlled simulation or approved review,19_incident_timeline.py
+M07,Process injection indicator in endpoint telemetry,Controlled simulation or approved review,07_endpoint_event_review.py
+M08,Executable packed or high entropy,Controlled simulation or approved review,16_static_artifact_review.py
+M09,Malware sample communicates with unknown domain,Controlled simulation or approved review,19_incident_timeline.py
+M10,Ransomware-like mass-file activity,Controlled simulation or approved review,07_endpoint_event_review.py
+K01,Global keystroke collection indicator,Controlled simulation or approved review,07_endpoint_event_review.py
+K02,Foreground application handles form input,Controlled simulation or approved review,13_input_scope_demo.py
+K03,Browser extension requests broad permissions,Controlled simulation or approved review,07_endpoint_event_review.py
+K04,Credential phishing notification,Controlled simulation or approved review,08_email_header_review.py
+K05,Weak password hashing in application database,Controlled simulation or approved review,18_session_policy_review.py
+K06,Password spraying indicators,Controlled simulation or approved review,06_credential_event_review.py
+K07,Session cookie missing protection flags,Controlled simulation or approved review,18_session_policy_review.py
+K08,Session fixation through missing identifier rotation,Controlled simulation or approved review,18_session_policy_review.py
+K09,Access token with overbroad permissions,Controlled simulation or approved review,17_access_graph_audit.py
+K10,OAuth consent grants unexpected access,Controlled simulation or approved review,17_access_graph_audit.py
+K11,Service-account secret found in a config file,Controlled simulation or approved review,09_file_static_triage.py
+K12,Unexpected success without MFA,Controlled simulation or approved review,06_credential_event_review.py
+E01,Old public DNS record points to stale infrastructure,Owned-system / offline evidence,01_scope_guard.py
+E02,Unexpected externally reachable service,Owned-system / offline evidence,01_scope_guard.py
+E03,SSH password authentication enabled on owned VPS,Owned-system / offline evidence,01_scope_guard.py
+E04,TLS certificate hostname mismatch,Owned-system / offline evidence,10_http_readonly.py
+E05,Missing HTTP security headers,Owned-system / offline evidence,10_http_readonly.py
+E06,Forgotten management page,Owned-system / offline evidence,01_scope_guard.py
+E07,Cloud service credential scope drift,Owned-system / offline evidence,17_access_graph_audit.py
+E08,Container mounts host path without need,Owned-system / offline evidence,17_access_graph_audit.py
+E09,VPS security updates are overdue,Owned-system / offline evidence,21_evidence_manifest.py
+E10,Incident report cannot identify tested assets,Owned-system / offline evidence,21_evidence_manifest.py
+D01,Authentication failures followed by unknown process,Controlled simulation or approved review,19_incident_timeline.py
+D02,Security alert with benign administrator explanation,Controlled simulation or approved review,07_endpoint_event_review.py
+D03,Delayed detection of rogue Wi-Fi access point,Controlled simulation or approved review,05_deauth_capture_analysis.py
+D04,Management frame alert without user impact,Controlled simulation or approved review,20_parse_80211_pcap.py
+D05,Endpoint telemetry lost during a high-risk event,Controlled simulation or approved review,19_incident_timeline.py
+D06,Cookie security change breaks staging login,Controlled simulation or approved review,18_session_policy_review.py
+D07,False positive from packed legitimate application,Controlled simulation or approved review,16_static_artifact_review.py
+D08,Cross-layer incident: Wi-Fi to identity and endpoint,Controlled simulation or approved review,19_incident_timeline.py

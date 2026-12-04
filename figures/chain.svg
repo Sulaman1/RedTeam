@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="169" viewBox="0 0 850 169">
+<rect width="850" height="169" rx="12" fill="#f0f6fb"/>
+<text x="24" y="30" font-family="Lato,Arial" font-size="17" font-weight="700" fill="#183e64">ATTACK PATTERN AND VERIFICATION</text>
+<rect x="24" y="54" width="184" height="74" rx="11" fill="#173c62"/>
+<text x="116" y="79" text-anchor="middle" font-family="Lato,Arial" font-size="13" font-weight="700" fill="#f5f9fe">Threat</text>
+<text x="116" y="97" text-anchor="middle" font-family="Lato,Arial" font-size="13" font-weight="700" fill="#f5f9fe">precondition</text>
+<path d="M 209 90 L 226 90" stroke="#3186bd" stroke-width="4"/><path d="M 225 85 l 6 5 -6 5" fill="none" stroke="#3186bd" stroke-width="3"/>
+<rect x="232" y="54" width="184" height="74" rx="11" fill="#173c62"/>
+<text x="324" y="88" text-anchor="middle" font-family="Lato,Arial" font-size="13" font-weight="700" fill="#f5f9fe">Possible behavior</text>
+<path d="M 417 90 L 434 90" stroke="#3186bd" stroke-width="4"/><path d="M 433 85 l 6 5 -6 5" fill="none" stroke="#3186bd" stroke-width="3"/>
+<rect x="440" y="54" width="184" height="74" rx="11" fill="#173c62"/>
+<text x="532" y="79" text-anchor="middle" font-family="Lato,Arial" font-size="13" font-weight="700" fill="#f5f9fe">Independent</text>
+<text x="532" y="97" text-anchor="middle" font-family="Lato,Arial" font-size="13" font-weight="700" fill="#f5f9fe">evidence</text>
+<path d="M 625 90 L 642 90" stroke="#3186bd" stroke-width="4"/><path d="M 641 85 l 6 5 -6 5" fill="none" stroke="#3186bd" stroke-width="3"/>
+<rect x="648" y="54" width="184" height="74" rx="11" fill="#173c62"/>
+<text x="740" y="79" text-anchor="middle" font-family="Lato,Arial" font-size="13" font-weight="700" fill="#f5f9fe">Remediation +</text>
+<text x="740" y="97" text-anchor="middle" font-family="Lato,Arial" font-size="13" font-weight="700" fill="#f5f9fe">retest</text>
+<text x="24" y="153" font-family="Lato,Arial" font-size="10" fill="#476784">Owned or explicitly authorized targets only; high-risk mechanics use offline evidence.</text></svg>

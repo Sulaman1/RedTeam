@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "events": [
+    {
+      "timestamp": "2026-11-01T08:00:00Z",
+      "host": "lab-workstation",
+      "source": "auth",
+      "event": "test login failures",
+      "case": "IR-001"
+    },
+    {
+      "timestamp": "2026-11-01T08:01:00Z",
+      "host": "lab-workstation",
+      "source": "endpoint",
+      "event": "untrusted process started",
+      "case": "IR-001"
+    },
+    {
+      "timestamp": "2026-11-01T08:02:00Z",
+      "host": "lab-workstation",
+      "source": "network",
+      "event": "unexpected outbound attempt",
+      "case": "IR-001"
+    }
+  ]
+}

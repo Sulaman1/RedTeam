@@ -1,0 +1,26 @@
+{
+  "access_points": [
+    {
+      "ssid": "LAB-LEGACY",
+      "security": "WPA-PSK",
+      "cipher": "TKIP",
+      "pmf": "disabled",
+      "wps_enabled": true
+    },
+    {
+      "ssid": "LAB-MODERN",
+      "security": "WPA3-SAE",
+      "cipher": "CCMP",
+      "pmf": "required",
+      "wps_enabled": false
+    },
+    {
+      "ssid": "LAB-ENTERPRISE",
+      "security": "WPA2-ENTERPRISE",
+      "cipher": "CCMP",
+      "pmf": "capable",
+      "wps_enabled": false,
+      "certificate_validation": false
+    }
+  ]
+}

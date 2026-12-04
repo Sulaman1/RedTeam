@@ -1,0 +1,34 @@
+{
+  "events": [
+    {
+      "account": "alice",
+      "result": "denied",
+      "source": "lab-client",
+      "mfa": "n/a"
+    },
+    {
+      "account": "alice",
+      "result": "denied",
+      "source": "lab-client",
+      "mfa": "n/a"
+    },
+    {
+      "account": "alice",
+      "result": "denied",
+      "source": "lab-client",
+      "mfa": "n/a"
+    },
+    {
+      "account": "alice",
+      "result": "denied",
+      "source": "lab-client",
+      "mfa": "n/a"
+    },
+    {
+      "account": "bob",
+      "result": "success",
+      "source": "lab-client",
+      "mfa": "absent"
+    }
+  ]
+}

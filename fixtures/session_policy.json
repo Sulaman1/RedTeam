@@ -1,0 +1,18 @@
+{
+  "cookies": [
+    {
+      "name": "lab-session",
+      "Secure": false,
+      "HttpOnly": false,
+      "SameSite": "None",
+      "max_age_minutes": 1440
+    },
+    {
+      "name": "secure-session",
+      "Secure": true,
+      "HttpOnly": true,
+      "SameSite": "Lax",
+      "max_age_minutes": 30
+    }
+  ]
+}
