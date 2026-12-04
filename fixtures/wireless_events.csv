@@ -1,0 +1,9 @@
+minute,bssid,subtype,note
+12:01,02:00:00:00:00:01,deauth,synthetic
+12:01,02:00:00:00:00:01,deauth,synthetic
+12:01,02:00:00:00:00:01,deauth,synthetic
+12:01,02:00:00:00:00:01,deauth,synthetic
+12:01,02:00:00:00:00:01,deauth,synthetic
+12:01,02:00:00:00:00:01,deauth,synthetic
+12:02,02:00:00:00:00:02,deauth,synthetic
+12:02,02:00:00:00:00:02,deauth,synthetic

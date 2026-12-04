@@ -1,0 +1,15 @@
+{
+  "engagement": "REPLACE with written authorization before use",
+  "targets": {
+    "your-owned-vps.example.net": {
+      "expected_ips": [
+        "203.0.113.10"
+      ],
+      "actions": [
+        "headers",
+        "ports",
+        "tls"
+      ]
+    }
+  }
+}

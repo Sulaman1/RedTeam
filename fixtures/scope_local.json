@@ -1,0 +1,15 @@
+{
+  "engagement": "OWNED LOCAL TRAINING",
+  "targets": {
+    "127.0.0.1": {
+      "expected_ips": [
+        "127.0.0.1"
+      ],
+      "actions": [
+        "headers",
+        "ports",
+        "tls"
+      ]
+    }
+  }
+}

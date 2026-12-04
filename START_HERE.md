@@ -1,13 +1,45 @@
-# START HERE: Concise Red Team Engineering
+# Advanced Adversary Techniques Lab Book - Start Here
 
-**Main field guide:** `Red_Team_Engineering_Concise_Field_Guide.md` (also provided as PDF separately)  
-**Printable cheat sheets:** `Red_Team_Engineering_14_Cheat_Sheets.md` (also provided as PDF separately)  
-**Lab exercises:** `labs/` with 13 standalone Python programs, input fixtures, and a `setup.sh` script  
-**Suggested order:** Modules 1-6 foundations, 7-11 operator/analyst, 12-16 advanced and capstone  
-**Time:** About 12 weeks if studying consistently, longer when reviewing difficult material
+Book: `Advanced_Adversary_Techniques_Real_System_Lab_Book.pdf`  
+Source: `Advanced_Adversary_Techniques_Labs_and_Diagrams.zip`
 
-All scripts are for owned, authorized, offline or loopback-only training. No source file requires root privileges. The HTTP demo's identity header is intentionally not real authentication; never deploy it publicly.
+## 1. Unpack and run offline tests
 
-See `Lab_Quickstart.md` for run commands and expected results, and `Capstone_Report_Template.md` for a final report.
+    python3 labs/22_triage_tests.py
 
-This is a **concise companion** to a larger 120-chapter book. It curates the most transferable concepts; it is not an exhaustive replacement for the specialist chapters or professional experience.
+Expected: fifteen PASS lines plus one final summary. No external network access or wireless transmission is performed.
+
+## 2. Start the bounded reverse-callback exercise
+
+Terminal A:
+
+    python3 labs/02_reverse_receiver.py
+
+Terminal B:
+
+    python3 labs/03_reverse_sender.py
+
+This is **not** a shell. Only a fixed health-check JSON message is transmitted to 127.0.0.1.
+
+## 3. Investigate wireless security without sending attack frames
+
+    python3 labs/04_wifi_config_audit.py
+    python3 labs/11_make_offline_deauth_pcap.py
+    python3 labs/20_parse_80211_pcap.py
+
+Optional: `wireshark fixtures/synthetic_deauth.pcap`.
+
+## 4. Review endpoint and identity evidence
+
+    python3 labs/07_endpoint_event_review.py
+    python3 labs/06_credential_event_review.py
+    python3 labs/17_access_graph_audit.py
+    python3 labs/19_incident_timeline.py
+
+## 5. Remote owned host
+
+Create a private file based on `fixtures/scope_remote_TEMPLATE.json` with your **actual authorized** exact target and pinned IP. Documentation IPs are not real scan targets. Review the book's Lab 20. The only external request script makes a single TLS-validated HEAD request to an approved pinned IP.
+
+## Limits
+
+This pack does not contain executable stealth malware, covert global keyboard collectors, payloads that steal credentials, disruptive wireless frame transmitters, reverse shells or arbitrary-host compromise automation. Real systems can still be audited with explicit authority and read-only tool commands from the manual.

@@ -1,0 +1,30 @@
+{
+  "servers": [
+    {
+      "name": "legacy-lab",
+      "versions": [
+        "TLS1.0",
+        "TLS1.2"
+      ],
+      "hostname_validation": true,
+      "trusted_chain": true
+    },
+    {
+      "name": "modern-lab",
+      "versions": [
+        "TLS1.2",
+        "TLS1.3"
+      ],
+      "hostname_validation": true,
+      "trusted_chain": true
+    },
+    {
+      "name": "broken-test",
+      "versions": [
+        "TLS1.3"
+      ],
+      "hostname_validation": false,
+      "trusted_chain": false
+    }
+  ]
+}

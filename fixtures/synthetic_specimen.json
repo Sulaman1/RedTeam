@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "filename": "fictional_sample.exe",
+  "observed_behaviors": [
+    "unsigned_binary",
+    "startup_entry_created",
+    "outbound_network_attempt",
+    "input_hook_indicator"
+  ],
+  "not_real_software": true
+}

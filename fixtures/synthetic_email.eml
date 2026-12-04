@@ -1,0 +1,6 @@
+From: Support <support@example.test>
+Reply-To: support@helpdesk.example.test
+Authentication-Results: mx.example.test; spf=fail; dkim=none; dmarc=fail
+Subject: Synthetic awareness exercise
+
+This is a fictional exercise.
